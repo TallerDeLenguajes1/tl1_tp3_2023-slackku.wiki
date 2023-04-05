@@ -1,4 +1,3 @@
-# TL1-TP3-2023-slackku WIKI's
 Desarrollo del punto 6 y 7 del Trabajo Practico N°3 de Taller de Lenguajes 1.
 ## ¿Qué es una wiki? - ¿Para que suele usarse?
 Cada repositorio de GitHub, tiene integrada una sección de alojamiento de documentación, llamado Wiki. Su principal diferencia en comparación con los **README** recae en la cantidad de contenido, estos ultimos pueden servir para hacer un breve acercamiento a lo que el proyecto trata, por otro lado, una wiki puede tratarse de como usar, como se diseño, cuales fueron los principios detras del desarrollo del proyecto, entre otros tópicos más extensos.
